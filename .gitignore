@@ -1,0 +1,14 @@
+# Ambiente Python
+__pycache__/
+*.pyc
+
+# Ambiente virtual (caso use depois)
+venv/
+.env/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários
+*.log
